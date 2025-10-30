@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 AI/ML projects and improving my front-end & database skills.<br>👯 AI/ML, web dev, and tech innovation projects.<br>🌱 Deep Learning, Python, and modern web technologies.<br>💬AI, ML, Python, or web development.<br>
+🔭 AI/ML projects and improving my front-end & database skills.<br><br>🌱 Deep Learning, Python, and modern web technologies.
 
 
 ## 🌐 Socials:
